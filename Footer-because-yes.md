@@ -1,1 +1,0 @@
-[Roadmap](https://github.com/PikiktheYEET/Sword-Sorcery/wiki/Roadmap)
