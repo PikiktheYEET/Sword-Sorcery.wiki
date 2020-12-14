@@ -1,5 +1,5 @@
 
-This is the Homepage for my mod Sword Sorcery!
+This is the Homepage for my mod [Sword Sorcery](https://github.com/PikiktheYEET/Sword-Sorcery/wiki/About-Sword-Sorcery)!
 
 I will be posting pages for about various parts of the mod (How to get Crit Bruh and stuff like that) and a [Roadmap](https://github.com/PikiktheYEET/Sword-Sorcery/wiki/Roadmap) for the mod (With Update Names)!
 
